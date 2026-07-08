@@ -1,0 +1,74 @@
+{
+  "name": "IbraSoft ERP Enterprise",
+  "short_name": "IbraSoft ERP",
+  "description": "نظام متكامل لإدارة موارد المؤسسات",
+  "start_url": "/ibrasoft--erp/IBraSoft_ERP.html",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "theme_color": "#6366f1",
+  "background_color": "#ffffff",
+  "scope": "/ibrasoft--erp/",
+  "lang": "ar",
+  "dir": "rtl",
+  "id": "ibrasoft-erp-v1",
+  "categories": ["business", "productivity", "finance"],
+  "iarc_rating_id": "e84b072d-71b3-4d3e-86ae-31a8ce4e53f7", // مثال - احصل على معرف حقيقي من IARC
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "الفواتير",
+      "short_name": "فواتير",
+      "description": "عرض جميع الفواتير",
+      "url": "/ibrasoft--erp/IBraSoft_ERP.html?page=invoices",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "التقارير",
+      "short_name": "تقارير",
+      "description": "عرض التقارير المالية",
+      "url": "/ibrasoft--erp/IBraSoft_ERP.html?page=reports",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
+  ],
+  "launch_handler": {
+    "client_mode": ["focus-existing", "auto"]
+  },
+  "protocol_handlers": [
+    {
+      "protocol": "web+ibrasoft",
+      "url": "/ibrasoft--erp/handle-protocol?q=%s"
+    }
+  ],
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  "tabbed": {
+    "enabled": true,
+    "new_tab_button": "auto"
+  },
+  "note_taking": {
+    "new_note_url": "/ibrasoft--erp/new-note"
+  },
+  "widgets": [
+    {
+      "name": "ملخص سريع",
+      "description": "عرض ملخص الأرباح والخسائر",
+      "tag": "summary-widget",
+      "url": "/ibrasoft--erp/widget.html"
+    }
+  ]
+}
