@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "IbraSoft ERP",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "IbraSoft-erp",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "id": "Ibrahim",
+  "description": "نضام إبراهيم نظام إدارة موارد المؤسسات"
+}
